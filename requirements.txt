@@ -1,7 +1,3 @@
 requests
-hashlib
-uuid
 cryptography
-json
-threading
 proxyscrape
